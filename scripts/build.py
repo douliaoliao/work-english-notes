@@ -28,6 +28,19 @@ TZ_SHANGHAI = timezone(timedelta(hours=8))
 
 SKIP_HEADING_KEYWORDS = ("练习方式", "后续记录模板", "记录模板")
 SCENE_HEADING_RE = re.compile(r"练习[一二三四五六七八九十0-9]+")
+# Text under the H1 that only describes how notes are archived is not study content.
+ARCHIVE_INTRO_KEYWORDS = ("归档方式",)
+
+
+def guess_body_kind(text: str) -> str:
+    """Guess english/chinese/other from the script used in a body of text."""
+    cjk = len(re.findall(r"[\u4e00-\u9fff]", text))
+    latin = len(re.findall(r"[A-Za-z]", text))
+    if latin and latin >= 3 * cjk:
+        return "english"
+    if cjk and cjk >= latin:
+        return "chinese"
+    return "other"
 
 
 def classify_heading(text: str) -> str:
@@ -36,12 +49,14 @@ def classify_heading(text: str) -> str:
         return "skip"
     if re.match(r"^日期", t) and "场景" in t:
         return "skip"
-    if "中文原意" in t:
+    if "追问" in t or "问答" in t:
+        return "qa"
+    if "中文原意" in t or "中文对照" in t:
         return "chinese"
     if "最终英文" in t or "整理后的英文" in t:
         return "english"
-    if "追问" in t:
-        return "qa"
+    if re.search(r"英文.*(稿|汇报|朗读)", t) or t in ("英文", "英语"):
+        return "english"
     if any(k in t for k in ("重点纠正", "重点修正")):
         return "corrections"
     if "重点表达" in t:
@@ -122,6 +137,16 @@ def parse_blocks(text: str) -> list[dict]:
     while i < len(lines):
         line = lines[i]
         stripped = line.strip()
+        sub = HEADING_RE.match(stripped)
+        if sub:
+            blocks.append({
+                "type": "subheading",
+                "level": len(sub.group(1)),
+                "text": sub.group(2).strip(),
+                "html": inline_md(sub.group(2).strip()),
+            })
+            i += 1
+            continue
         if TABLE_LINE_RE.match(line):
             table_lines = []
             while i < len(lines) and TABLE_LINE_RE.match(lines[i]):
@@ -144,16 +169,25 @@ def parse_blocks(text: str) -> list[dict]:
             continue
         # collect ordinary text until a blank-line-separated special block
         buf = []
-        while i < len(lines) and not TABLE_LINE_RE.match(lines[i]) and not re.match(r"^[-*]\s+", lines[i].strip()):
+        while (
+            i < len(lines)
+            and not TABLE_LINE_RE.match(lines[i])
+            and not re.match(r"^[-*]\s+", lines[i].strip())
+            and not HEADING_RE.match(lines[i].strip())
+        ):
             buf.append(lines[i])
             i += 1
             # keep going through blank lines that are still part of paragraphs
             if i < len(lines) and lines[i].strip() == "":
-                # peek: if next non-empty is table/list, stop after including the blank
+                # peek: if next non-empty is table/list/heading, stop after including the blank
                 j = i
                 while j < len(lines) and lines[j].strip() == "":
                     j += 1
-                if j < len(lines) and (TABLE_LINE_RE.match(lines[j]) or re.match(r"^[-*]\s+", lines[j].strip())):
+                if j < len(lines) and (
+                    TABLE_LINE_RE.match(lines[j])
+                    or re.match(r"^[-*]\s+", lines[j].strip())
+                    or HEADING_RE.match(lines[j].strip())
+                ):
                     break
         flush_paragraph(buf)
     return blocks
@@ -162,7 +196,7 @@ def parse_blocks(text: str) -> list[dict]:
 def text_of_blocks(blocks: list[dict]) -> str:
     parts = []
     for b in blocks:
-        if b["type"] == "paragraph":
+        if b["type"] in ("paragraph", "subheading"):
             parts.append(b["text"])
         elif b["type"] == "list":
             parts.extend(b["items"])
@@ -207,12 +241,18 @@ def parse_qa(raw: str) -> dict:
     current: dict | None = None
     mode: str | None = None  # q, a, supp
     pending_field: str | None = None
+    pending_label = ""
 
     def finalize() -> None:
         nonlocal current
         if current and (current.get("q_en") or current.get("a_en") or current.get("text")):
             items.append(current)
         current = None
+
+    def take_label() -> str:
+        nonlocal pending_label
+        label, pending_label = pending_label, ""
+        return label
 
     def add_text(field_base: str, value: str, is_zh: bool) -> None:
         nonlocal current, pending_field
@@ -245,6 +285,9 @@ def parse_qa(raw: str) -> dict:
         if q:
             finalize()
             current = {"q_en": (q or "").strip(), "q_zh": "", "a_en": "", "a_zh": ""}
+            label = take_label()
+            if label:
+                current["label"] = label
             mode = "q"
             pending_field = "q_en" if current["q_en"] else None
             continue
@@ -257,6 +300,24 @@ def parse_qa(raw: str) -> dict:
                 current["a_en"] = ans
             mode = "a"
             pending_field = "a_en" if ans else "a_en"
+            continue
+        sub = HEADING_RE.match(s)
+        if sub:
+            # "### 1. UAT 修复的下一步": topic label for the next Q/A pair
+            finalize()
+            pending_label = sub.group(2).strip()
+            mode = None
+            continue
+        numbered = re.match(r"^\d+[.)、]\s*\*\*(.+?)\*\*\s*$", s)
+        if numbered and mode != "supp":
+            # "1. **Question?**" followed by the answer on the next line
+            finalize()
+            current = {"q_en": numbered.group(1).strip(), "q_zh": "", "a_en": "", "a_zh": ""}
+            label = take_label()
+            if label:
+                current["label"] = label
+            mode = "na"
+            pending_field = "q_en"
             continue
         zh_label = re.match(r"^中文[：:]\s*(.*)$", s)
         if zh_label:
@@ -274,6 +335,10 @@ def parse_qa(raw: str) -> dict:
             else:
                 supplements[-1]["en"] = (supplements[-1]["en"] + "\n" + s).strip() if supplements[-1]["en"] else s
             continue
+        if mode == "na":
+            # answer lines of a numbered question, until the next numbered question
+            add_text("a", s, looks_zh(s))
+            continue
         if mode in ("q", "a"):
             is_zh = looks_zh(s)
             add_text(mode, s, is_zh)
@@ -285,14 +350,23 @@ def parse_qa(raw: str) -> dict:
             current["text"] = (current.get("text") or "") + "\n" + s
 
     finalize()
+    if pending_label:
+        preamble_tail = pending_label
+    else:
+        preamble_tail = ""
     # drop empty preamble-only stubs
     cleaned = []
     preamble = []
     for it in items:
         if it.get("q_en") or it.get("a_en"):
-            cleaned.append({k: (it.get(k) or "").strip() for k in ("q_en", "q_zh", "a_en", "a_zh")})
+            entry = {k: (it.get(k) or "").strip() for k in ("q_en", "q_zh", "a_en", "a_zh")}
+            if it.get("label"):
+                entry = {"label": it["label"], **entry}
+            cleaned.append(entry)
         elif it.get("text"):
             preamble.append(it["text"])
+    if preamble_tail:
+        preamble.append(preamble_tail)
     return {"items": cleaned, "supplements": supplements, "preamble": "\n".join(preamble).strip()}
 
 
@@ -313,12 +387,52 @@ def parse_note_file(path: Path) -> dict | None:
 
     title = clean_title(parts[0][1], slug_title) if parts else clean_title("", slug_title)
 
-    # Body of each heading is until the next heading
+    # Body of each heading is until the next heading.
+    # The first H1 is the document title. Later H1s, if any, are kept as content.
     sections_src = []
+    h1_seen = False
     for i, (level, heading, start, body_start) in enumerate(parts):
         end = parts[i + 1][2] if i + 1 < len(parts) else len(lines)
         body = "\n".join(lines[body_start:end]).rstrip()
-        sections_src.append({"level": level, "heading": heading, "body": body, "kind": classify_heading(heading)})
+        is_title = level == 1 and not h1_seen
+        if level == 1:
+            h1_seen = True
+        sections_src.append({
+            "level": level,
+            "heading": heading,
+            "body": body,
+            "kind": classify_heading(heading),
+            "is_title": is_title,
+        })
+    if not parts:
+        # No headings at all: the whole file is the body.
+        sections_src.append({
+            "level": 1, "heading": "", "body": raw.strip(),
+            "kind": "other", "is_title": True,
+        })
+
+    # Group deeper sub-headings (e.g. ### under ##) into their parent section so the
+    # parent keeps its content. Sub-headings under a scene heading or a skipped
+    # heading (练习方式 / 模板) stay separate and keep the old behaviour.
+    grouped: list[dict] = []
+    container: dict | None = None
+    for sec in sections_src:
+        if sec["is_title"]:
+            grouped.append(sec)
+            container = None
+            continue
+        if container is not None and sec["level"] > container["level"]:
+            piece = "#" * sec["level"] + " " + sec["heading"]
+            if sec["body"].strip():
+                piece += "\n\n" + sec["body"]
+            container["body"] = (container["body"].rstrip() + "\n\n" + piece).strip()
+            continue
+        grouped.append(sec)
+        if sec["kind"] in ("scene", "skip"):
+            container = None
+        else:
+            container = sec
+    sections_src = grouped
 
     # Skip the H1 itself as a section; keep only its intro if any (usually empty)
     scenes: list[dict] = []
@@ -336,8 +450,30 @@ def parse_note_file(path: Path) -> dict | None:
         kind = sec["kind"]
         heading = sec["heading"]
         body = sec["body"]
-        if sec["level"] == 1 and heading == (parts[0][1] if parts else heading):
-            # H1 body may contain intro text before the first subheading; ignore general archive instructions
+        if sec.get("is_title"):
+            # Text directly under the H1 (before the first subheading), or the whole
+            # body of a note that has no subheadings at all (e.g. a plain reading script).
+            intro = body.strip()
+            if intro and not any(k in intro for k in ARCHIVE_INTRO_KEYWORDS):
+                intro, trailing_note = extract_trailing_note(intro)
+                if trailing_note:
+                    extra_notes.append(trailing_note)
+                if intro.strip():
+                    kind = guess_body_kind(intro)
+                    blocks = parse_blocks(intro)
+                    if kind == "english":
+                        label = "英文"
+                    else:
+                        # Chinese/mixed intro text (e.g. practice date notes) is shown as a 说明 note,
+                        # so it is not mistaken for the 中文原意 section.
+                        kind = "note"
+                        label = "说明"
+                    current_scene["sections"].append({
+                        "type": kind,
+                        "heading": label,
+                        "blocks": blocks,
+                        "text": text_of_blocks(blocks),
+                    })
             continue
         if kind == "skip":
             skipping = True

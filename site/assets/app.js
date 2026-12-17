@@ -125,6 +125,7 @@
         const items = (b.html_items || []).map((it) => "<li>" + highlightHtml(it, query) + "</li>").join("");
         return "<ul>" + items + "</ul>";
       }
+      if (b.type === "subheading") return '<h4 class="subhead">' + highlightHtml(b.html, query) + "</h4>";
       return "";
     }).join("");
   }
@@ -149,6 +150,9 @@
   }
 
   function headingOf(section) {
+    // "other" sections have no fixed label; show their own heading instead of "其他".
+    if (section.type === "other" && section.heading) return section.heading;
+    if (section.type === "note" && section.heading) return section.heading;
     return SECTION_LABELS[section.type] || section.heading || "记录";
   }
 
@@ -178,6 +182,7 @@
   function renderQA(section, query) {
     const items = (section.items || []).map((it) => {
       return '<article class="qa">' +
+        (it.label ? '<div class="qa-label">' + highlightHtml(escapeHtml(it.label), query) + "</div>" : "") +
         '<div class="q">' +
           '<div class="tag">Q</div>' +
           '<div class="english-slot"><div class="qa-en english-content">' + highlightHtml(escapeHtml(it.q_en), query) + "</div>" + hiddenPlaceholder("en") + "</div>" +
@@ -210,12 +215,23 @@
   }
 
   function renderGeneric(section, query) {
-    const table = firstTable(section);
-    const otherBlocks = (section.blocks || []).filter((b) => b.type !== "table");
     const cls = section.type === "note" || section.type === "pending" || section.type === "review" ? section.type : "block";
+    // Render every block in document order (a section may hold several tables).
     let inner = "";
-    if (otherBlocks.length) inner += '<div class="prose">' + renderBlocks(otherBlocks, query) + "</div>";
-    if (table) inner += renderTable(table, query, section.type);
+    let run = [];
+    const flush = () => {
+      if (run.length) inner += '<div class="prose">' + renderBlocks(run, query) + "</div>";
+      run = [];
+    };
+    for (const b of section.blocks || []) {
+      if (b.type === "table") {
+        flush();
+        inner += renderTable(b, query, section.type);
+      } else {
+        run.push(b);
+      }
+    }
+    flush();
     return '<section class="' + cls + ' block">' +
       '<div class="block-head"><h3>' + escapeHtml(headingOf(section)) + "</h3></div>" +
       inner +

@@ -1,7 +1,946 @@
 {
-  "generated_at": "2026-11-25 23:28:27 +0800",
-  "count": 3,
+  "generated_at": "2026-12-17 12:03:16 +0800",
+  "count": 6,
   "notes": [
+    {
+      "id": "2026-12-16",
+      "date": "2026-12-16",
+      "weekday": "周三",
+      "title": "站会英语朗读稿",
+      "filename": "2026-12-16_站会英语朗读稿.md",
+      "slug": "2026-12-16_站会英语朗读稿",
+      "scenes": [
+        {
+          "title": "",
+          "sections": [
+            {
+              "type": "english",
+              "heading": "英文站会稿",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Yesterday morning, I attended a grooming session for the Gamma account. The goal was to clarify AC so we could estimate the effort.",
+                  "html": "Yesterday morning, I attended a grooming session for the Gamma account. The goal was to clarify AC so we could estimate the effort."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "In the afternoon, I worked on the design upgrades for TA, Case Tracker, and PT. After generating the V9 versions, I ran into several hundred errors. Some of the existing V8 flows weren't compatible with V9, so I started fixing the issues. Toward the end of the day, I joined a meeting to discuss splitting and restoring the database.",
+                  "html": "In the afternoon, I worked on the design upgrades for TA, Case Tracker, and PT. After generating the V9 versions, I ran into several hundred errors. Some of the existing V8 flows weren&#x27;t compatible with V9, so I started fixing the issues. Toward the end of the day, I joined a meeting to discuss splitting and restoring the database."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Today, I have a training session in the morning and a demo and a retro in the afternoon. I'll spend the rest of my time fixing the V9 issues.",
+                  "html": "Today, I have a training session in the morning and a demo and a retro in the afternoon. I&#x27;ll spend the rest of my time fixing the V9 issues."
+                }
+              ],
+              "text": "Yesterday morning, I attended a grooming session for the Gamma account. The goal was to clarify AC so we could estimate the effort.\nIn the afternoon, I worked on the design upgrades for TA, Case Tracker, and PT. After generating the V9 versions, I ran into several hundred errors. Some of the existing V8 flows weren't compatible with V9, so I started fixing the issues. Toward the end of the day, I joined a meeting to discuss splitting and restoring the database.\nToday, I have a training session in the morning and a demo and a retro in the afternoon. I'll spend the rest of my time fixing the V9 issues."
+            },
+            {
+              "type": "chinese",
+              "heading": "中文对照",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "昨天上午，我参加了 Gamma account 的 Grooming 会议。会议的目的是明确 AC，方便我们估算工作量。",
+                  "html": "昨天上午，我参加了 Gamma account 的 Grooming 会议。会议的目的是明确 AC，方便我们估算工作量。"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "下午，我做了 TA、Case Tracker 和 PT 的 Design 升级。生成 V9 版本后，我遇到了几百个报错。部分原有的 V8 flow 与 V9 不兼容，所以我开始修复这些问题。快下班时，我参加了一个讨论数据库拆分和还原的会议。",
+                  "html": "下午，我做了 TA、Case Tracker 和 PT 的 Design 升级。生成 V9 版本后，我遇到了几百个报错。部分原有的 V8 flow 与 V9 不兼容，所以我开始修复这些问题。快下班时，我参加了一个讨论数据库拆分和还原的会议。"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "今天上午有一场培训，下午有 Demo 和 Retro。我会用其余时间继续修复 V9 的问题。",
+                  "html": "今天上午有一场培训，下午有 Demo 和 Retro。我会用其余时间继续修复 V9 的问题。"
+                }
+              ],
+              "text": "昨天上午，我参加了 Gamma account 的 Grooming 会议。会议的目的是明确 AC，方便我们估算工作量。\n下午，我做了 TA、Case Tracker 和 PT 的 Design 升级。生成 V9 版本后，我遇到了几百个报错。部分原有的 V8 flow 与 V9 不兼容，所以我开始修复这些问题。快下班时，我参加了一个讨论数据库拆分和还原的会议。\n今天上午有一场培训，下午有 Demo 和 Retro。我会用其余时间继续修复 V9 的问题。"
+            },
+            {
+              "type": "qa",
+              "heading": "站会追问",
+              "items": [
+                {
+                  "q_en": "What was the goal of the grooming meeting yesterday morning?",
+                  "q_zh": "",
+                  "a_en": "The goal was to clarify AC so we could estimate the effort.",
+                  "a_zh": ""
+                },
+                {
+                  "q_en": "What exactly went wrong after the V9 upgrade?",
+                  "q_zh": "",
+                  "a_en": "Some of the existing V8 flows weren't compatible with V9. I ran into several hundred errors after generating the V9 versions.",
+                  "a_zh": ""
+                },
+                {
+                  "q_en": "What will you do today besides fixing those issues?",
+                  "q_zh": "",
+                  "a_en": "I have a training session in the morning and a demo and a retro in the afternoon.",
+                  "a_zh": ""
+                }
+              ],
+              "supplements": [],
+              "preamble": "",
+              "text": "\n1. **What was the goal of the grooming meeting yesterday morning?**  \n   The goal was to clarify AC so we could estimate the effort.\n\n2. **What exactly went wrong after the V9 upgrade?**  \n   Some of the existing V8 flows weren't compatible with V9. I ran into several hundred errors after generating the V9 versions.\n\n3. **What will you do today besides fixing those issues?**  \n   I have a training session in the morning and a demo and a retro in the afternoon."
+            },
+            {
+              "type": "expressions",
+              "heading": "重点表达",
+              "blocks": [
+                {
+                  "type": "table",
+                  "columns": [
+                    "表达",
+                    "用法"
+                  ],
+                  "rows": [
+                    [
+                      "clarify AC so we could estimate the effort",
+                      "明确 AC，以便估算工作量。could 后接动词原形 estimate。"
+                    ],
+                    [
+                      "estimate accurately",
+                      "准确估算。accurately 的重音在第一个音节。"
+                    ],
+                    [
+                      "be compatible with V9",
+                      "与 V9 兼容。compatible 的重音在第二个音节。"
+                    ],
+                    [
+                      "run into several hundred errors",
+                      "遇到几百个报错。昨日汇报用 ran into。泛指几百个也可以说 hundreds of errors。"
+                    ],
+                    [
+                      "toward the end of the day",
+                      "临近下班时。"
+                    ],
+                    [
+                      "split and restore the database",
+                      "拆分和还原数据库。"
+                    ],
+                    [
+                      "keep fixing the V9 issues",
+                      "继续修复 V9 的问题。多处问题用 issues。"
+                    ]
+                  ]
+                }
+              ],
+              "text": "表达 用法\nclarify AC so we could estimate the effort 明确 AC，以便估算工作量。could 后接动词原形 estimate。\nestimate accurately 准确估算。accurately 的重音在第一个音节。\nbe compatible with V9 与 V9 兼容。compatible 的重音在第二个音节。\nrun into several hundred errors 遇到几百个报错。昨日汇报用 ran into。泛指几百个也可以说 hundreds of errors。\ntoward the end of the day 临近下班时。\nsplit and restore the database 拆分和还原数据库。\nkeep fixing the V9 issues 继续修复 V9 的问题。多处问题用 issues。"
+            }
+          ]
+        }
+      ],
+      "search_text": "2026-12-16\n站会英语朗读稿\n站会英语朗读稿\n英文站会稿\nYesterday morning, I attended a grooming session for the Gamma account. The goal was to clarify AC so we could estimate the effort.\nIn the afternoon, I worked on the design upgrades for TA, Case Tracker, and PT. After generating the V9 versions, I ran into several hundred errors. Some of the existing V8 flows weren't compatible with V9, so I started fixing the issues. Toward the end of the day, I joined a meeting to discuss splitting and restoring the database.\nToday, I have a training session in the morning and a demo and a retro in the afternoon. I'll spend the rest of my time fixing the V9 issues.\n中文对照\n昨天上午，我参加了 Gamma account 的 Grooming 会议。会议的目的是明确 AC，方便我们估算工作量。\n下午，我做了 TA、Case Tracker 和 PT 的 Design 升级。生成 V9 版本后，我遇到了几百个报错。部分原有的 V8 flow 与 V9 不兼容，所以我开始修复这些问题。快下班时，我参加了一个讨论数据库拆分和还原的会议。\n今天上午有一场培训，下午有 Demo 和 Retro。我会用其余时间继续修复 V9 的问题。\n站会追问\n\n1. **What was the goal of the grooming meeting yesterday morning?**  \n   The goal was to clarify AC so we could estimate the effort.\n\n2. **What exactly went wrong after the V9 upgrade?**  \n   Some of the existing V8 flows weren't compatible with V9. I ran into several hundred errors after generating the V9 versions.\n\n3. **What will you do today besides fixing those issues?**  \n   I have a training session in the morning and a demo and a retro in the afternoon.\nWhat was the goal of the grooming meeting yesterday morning?\nThe goal was to clarify AC so we could estimate the effort.\nWhat exactly went wrong after the V9 upgrade?\nSome of the existing V8 flows weren't compatible with V9. I ran into several hundred errors after generating the V9 versions.\nWhat will you do today besides fixing those issues?\nI have a training session in the morning and a demo and a retro in the afternoon.\n重点表达\n表达 用法\nclarify AC so we could estimate the effort 明确 AC，以便估算工作量。could 后接动词原形 estimate。\nestimate accurately 准确估算。accurately 的重音在第一个音节。\nbe compatible with V9 与 V9 兼容。compatible 的重音在第二个音节。\nrun into several hundred errors 遇到几百个报错。昨日汇报用 ran into。泛指几百个也可以说 hundreds of errors。\ntoward the end of the day 临近下班时。\nsplit and restore the database 拆分和还原数据库。\nkeep fixing the V9 issues 继续修复 V9 的问题。多处问题用 issues。"
+    },
+    {
+      "id": "2026-12-10",
+      "date": "2026-12-10",
+      "weekday": "周四",
+      "title": "站会英语朗读稿",
+      "filename": "2026-12-10_站会英语朗读稿.md",
+      "slug": "2026-12-10_站会英语朗读稿",
+      "scenes": [
+        {
+          "title": "",
+          "sections": [
+            {
+              "type": "english",
+              "heading": "英文",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Before I started working on the AI project, I finished the design upgrade for the New Client Onboard module. I tested it in the test environment, and it's running as expected. I think QA has finished testing it too.",
+                  "html": "Before I started working on the AI project, I finished the design upgrade for the New Client Onboard module. I tested it in the test environment, and it&#x27;s running as expected. I think QA has finished testing it too."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Next week, I plan to work on the design upgrades for TA, Case Tracker, and PT. I'll also estimate how much work each option would take: upgrading the existing systems or rebuilding them. Then I'll send jacky a summary of the estimates.",
+                  "html": "Next week, I plan to work on the design upgrades for TA, Case Tracker, and PT. I&#x27;ll also estimate how much work each option would take: upgrading the existing systems or rebuilding them. Then I&#x27;ll send jacky a summary of the estimates."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "As for PT permissions, I updated forty-nine pages where the rules were clear. Tomorrow, I'll set up a meeting with the PO to go over the remaining pages. Once we confirm the rules, I'll update those pages.",
+                  "html": "As for PT permissions, I updated forty-nine pages where the rules were clear. Tomorrow, I&#x27;ll set up a meeting with the PO to go over the remaining pages. Once we confirm the rules, I&#x27;ll update those pages."
+                }
+              ],
+              "text": "Before I started working on the AI project, I finished the design upgrade for the New Client Onboard module. I tested it in the test environment, and it's running as expected. I think QA has finished testing it too.\nNext week, I plan to work on the design upgrades for TA, Case Tracker, and PT. I'll also estimate how much work each option would take: upgrading the existing systems or rebuilding them. Then I'll send jacky a summary of the estimates.\nAs for PT permissions, I updated forty-nine pages where the rules were clear. Tomorrow, I'll set up a meeting with the PO to go over the remaining pages. Once we confirm the rules, I'll update those pages."
+            }
+          ]
+        }
+      ],
+      "search_text": "2026-12-10\n站会英语朗读稿\n站会英语朗读稿\n英文\nBefore I started working on the AI project, I finished the design upgrade for the New Client Onboard module. I tested it in the test environment, and it's running as expected. I think QA has finished testing it too.\nNext week, I plan to work on the design upgrades for TA, Case Tracker, and PT. I'll also estimate how much work each option would take: upgrading the existing systems or rebuilding them. Then I'll send jacky a summary of the estimates.\nAs for PT permissions, I updated forty-nine pages where the rules were clear. Tomorrow, I'll set up a meeting with the PO to go over the remaining pages. Once we confirm the rules, I'll update those pages."
+    },
+    {
+      "id": "2026-12-01",
+      "date": "2026-12-01",
+      "weekday": "周二",
+      "title": "站会英语练习",
+      "filename": "2026-12-01_站会英语练习.md",
+      "slug": "2026-12-01_站会英语练习",
+      "scenes": [
+        {
+          "title": "",
+          "sections": [
+            {
+              "type": "note",
+              "heading": "说明",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "练习日期：2026-12-01。工作发生日期：2026-11-30（周一）。",
+                  "html": "练习日期：2026-12-01。工作发生日期：2026-11-30（周一）。"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "本次站会汇报的是昨天（11 月 30 日）的工作。",
+                  "html": "本次站会汇报的是昨天（11 月 30 日）的工作。"
+                }
+              ],
+              "text": "练习日期：2026-12-01。工作发生日期：2026-11-30（周一）。\n本次站会汇报的是昨天（11 月 30 日）的工作。"
+            },
+            {
+              "type": "other",
+              "heading": "名称约定",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Lemon、Jacky、Yoki（人名）；DO team（团队，暂不展开未确认的全称）；5100 environment（环境）。",
+                  "html": "Lemon、Jacky、Yoki（人名）；DO team（团队，暂不展开未确认的全称）；5100 environment（环境）。"
+                }
+              ],
+              "text": "Lemon、Jacky、Yoki（人名）；DO team（团队，暂不展开未确认的全称）；5100 environment（环境）。"
+            },
+            {
+              "type": "chinese",
+              "heading": "中文原意",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "11 月 30 日，我修复了 5100 环境中与 New Task List Report 相关的一个 UAT 问题。根因仍未完全明确。Lemon 在另一个 Teams 聊天中提供了详细的验收标准，这个问题可能还有一个新 ticket。Yoki 还没时间验证，所以我正在等待 Yoki 检查。这个修复也需要经过 QA 检查。",
+                  "html": "11 月 30 日，我修复了 5100 环境中与 New Task List Report 相关的一个 UAT 问题。根因仍未完全明确。Lemon 在另一个 Teams 聊天中提供了详细的验收标准，这个问题可能还有一个新 ticket。Yoki 还没时间验证，所以我正在等待 Yoki 检查。这个修复也需要经过 QA 检查。"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "我还把 Individual Product Report 交接给了 DO 团队。交接会议后，他们发来了三个问题。我检查了报表代码，与 PO 讨论、澄清了这些问题，然后通过邮件回复。",
+                  "html": "我还把 Individual Product Report 交接给了 DO 团队。交接会议后，他们发来了三个问题。我检查了报表代码，与 PO 讨论、澄清了这些问题，然后通过邮件回复。"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Jacky 让我更新 CMDB 中 IA 和 PTS 的信息。服务器团队新增了 business tier 字段，表示各系统对业务的重要程度。生产环境出现问题时，这能帮助他们决定优先处理哪些系统。我填写了 IA 和 PTS 的相关信息。",
+                  "html": "Jacky 让我更新 CMDB 中 IA 和 PTS 的信息。服务器团队新增了 business tier 字段，表示各系统对业务的重要程度。生产环境出现问题时，这能帮助他们决定优先处理哪些系统。我填写了 IA 和 PTS 的相关信息。"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "待确认：前面的口述“根因仍不明确”是否实际指需求或 AC 不明确；新 ticket 是否已创建也未确认。这里保留不确定性，不将推测写成事实。",
+                  "html": "待确认：前面的口述“根因仍不明确”是否实际指需求或 AC 不明确；新 ticket 是否已创建也未确认。这里保留不确定性，不将推测写成事实。"
+                }
+              ],
+              "text": "11 月 30 日，我修复了 5100 环境中与 New Task List Report 相关的一个 UAT 问题。根因仍未完全明确。Lemon 在另一个 Teams 聊天中提供了详细的验收标准，这个问题可能还有一个新 ticket。Yoki 还没时间验证，所以我正在等待 Yoki 检查。这个修复也需要经过 QA 检查。\n我还把 Individual Product Report 交接给了 DO 团队。交接会议后，他们发来了三个问题。我检查了报表代码，与 PO 讨论、澄清了这些问题，然后通过邮件回复。\nJacky 让我更新 CMDB 中 IA 和 PTS 的信息。服务器团队新增了 business tier 字段，表示各系统对业务的重要程度。生产环境出现问题时，这能帮助他们决定优先处理哪些系统。我填写了 IA 和 PTS 的相关信息。\n待确认：前面的口述“根因仍不明确”是否实际指需求或 AC 不明确；新 ticket 是否已创建也未确认。这里保留不确定性，不将推测写成事实。"
+            },
+            {
+              "type": "english",
+              "heading": "最终英文汇报",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Yesterday, I fixed a UAT issue related to the New Task List Report in the 5100 environment. However, the root cause is still not fully clear. Lemon provided detailed AC in another Teams chat, and there may also be a new ticket for this issue. Yoki hasn’t had time to verify the fix yet, so I’m waiting for Yoki to check it. The fix also needs to be checked by QA.",
+                  "html": "Yesterday, I fixed a UAT issue related to the New Task List Report in the 5100 environment. However, the root cause is still not fully clear. Lemon provided detailed AC in another Teams chat, and there may also be a new ticket for this issue. Yoki hasn’t had time to verify the fix yet, so I’m waiting for Yoki to check it. The fix also needs to be checked by QA."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "I also handed over the Individual Product Report to the DO team. After the handover meeting, they sent me three questions. I checked the report code and discussed the questions with the PO to clarify the issues. Then I replied by email.",
+                  "html": "I also handed over the Individual Product Report to the DO team. After the handover meeting, they sent me three questions. I checked the report code and discussed the questions with the PO to clarify the issues. Then I replied by email."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Jacky asked me to update the information for IA and PTS in CMDB. The server team added a new field called “business tier” to show how important each system is to the business. When there’s an issue in production, this helps them decide which systems to fix first. I filled in the relevant information for IA and PTS.",
+                  "html": "Jacky asked me to update the information for IA and PTS in CMDB. The server team added a new field called “business tier” to show how important each system is to the business. When there’s an issue in production, this helps them decide which systems to fix first. I filled in the relevant information for IA and PTS."
+                }
+              ],
+              "text": "Yesterday, I fixed a UAT issue related to the New Task List Report in the 5100 environment. However, the root cause is still not fully clear. Lemon provided detailed AC in another Teams chat, and there may also be a new ticket for this issue. Yoki hasn’t had time to verify the fix yet, so I’m waiting for Yoki to check it. The fix also needs to be checked by QA.\nI also handed over the Individual Product Report to the DO team. After the handover meeting, they sent me three questions. I checked the report code and discussed the questions with the PO to clarify the issues. Then I replied by email.\nJacky asked me to update the information for IA and PTS in CMDB. The server team added a new field called “business tier” to show how important each system is to the business. When there’s an issue in production, this helps them decide which systems to fix first. I filled in the relevant information for IA and PTS."
+            },
+            {
+              "type": "qa",
+              "heading": "英文追问与回答",
+              "items": [
+                {
+                  "label": "1. UAT 修复的下一步",
+                  "q_en": "What’s the next step for the UAT fix in the 5100 environment?",
+                  "q_zh": "5100 环境中的 UAT 修复，下一步是什么？",
+                  "a_en": "I’m waiting for Yoki to verify the fix. Since this is a UAT issue, it also needs to be checked by QA.",
+                  "a_zh": "我正在等 Yoki 验证修复。因为这是 UAT 问题，也需要经过 QA 检查。"
+                },
+                {
+                  "label": "2. 报表交接后的问题",
+                  "q_en": "What did the DO team send you after the handover meeting, and how did you handle it?",
+                  "q_zh": "交接会议后，DO 团队发给你什么，你是怎么处理的？",
+                  "a_en": "They sent me three questions. I checked the report code, discussed the questions with the PO, and replied by email.",
+                  "a_zh": "他们发来了三个问题。我检查了报表代码，与 PO 讨论了这些问题，然后通过邮件回复。"
+                },
+                {
+                  "label": "3. CMDB 任务",
+                  "q_en": "What task did Jacky give you about CMDB?",
+                  "q_zh": "Jacky 给你安排了什么 CMDB 任务？",
+                  "a_en": "Jacky asked me to fill in the information for IA and PTS in CMDB. The new business tier field helps the server team decide which systems to fix first when there’s an issue in production.",
+                  "a_zh": "Jacky 让我填写 CMDB 中 IA 和 PTS 的信息。生产环境出现问题时，新的 business tier 字段可以帮助服务器团队决定先处理哪些系统。"
+                }
+              ],
+              "supplements": [],
+              "preamble": "",
+              "text": "### 1. UAT 修复的下一步\n\n\n**Q:** What’s the next step for the UAT fix in the 5100 environment?\n\n中文：5100 环境中的 UAT 修复，下一步是什么？\n\n**A:** I’m waiting for Yoki to verify the fix. Since this is a UAT issue, it also needs to be checked by QA.\n\n中文：我正在等 Yoki 验证修复。因为这是 UAT 问题，也需要经过 QA 检查。\n\n### 2. 报表交接后的问题\n\n\n**Q:** What did the DO team send you after the handover meeting, and how did you handle it?\n\n中文：交接会议后，DO 团队发给你什么，你是怎么处理的？\n\n**A:** They sent me three questions. I checked the report code, discussed the questions with the PO, and replied by email.\n\n中文：他们发来了三个问题。我检查了报表代码，与 PO 讨论了这些问题，然后通过邮件回复。\n\n### 3. CMDB 任务\n\n\n**Q:** What task did Jacky give you about CMDB?\n\n中文：Jacky 给你安排了什么 CMDB 任务？\n\n**A:** Jacky asked me to fill in the information for IA and PTS in CMDB. The new business tier field helps the server team decide which systems to fix first when there’s an issue in production.\n\n中文：Jacky 让我填写 CMDB 中 IA 和 PTS 的信息。生产环境出现问题时，新的 business tier 字段可以帮助服务器团队决定先处理哪些系统。"
+            },
+            {
+              "type": "other",
+              "heading": "重点讲解：It also needs to be checked by QA.",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "意思：这个修复也需要由 QA 检查。",
+                  "html": "意思：这个修复也需要由 QA 检查。"
+                },
+                {
+                  "type": "subheading",
+                  "level": 3,
+                  "text": "先比较两种说法",
+                  "html": "先比较两种说法"
+                },
+                {
+                  "type": "table",
+                  "columns": [
+                    "英文",
+                    "中文",
+                    "谁做检查"
+                  ],
+                  "rows": [
+                    [
+                      "I need to check it.",
+                      "我需要检查它。",
+                      "我去检查。"
+                    ],
+                    [
+                      "It needs to be checked.",
+                      "它需要被检查。",
+                      "它接受检查。"
+                    ]
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "“它”不能自己检查自己，这里要表达“被检查”，所以使用被动结构。",
+                  "html": "“它”不能自己检查自己，这里要表达“被检查”，所以使用被动结构。"
+                },
+                {
+                  "type": "subheading",
+                  "level": 3,
+                  "text": "把句子拆开",
+                  "html": "把句子拆开"
+                },
+                {
+                  "type": "table",
+                  "columns": [
+                    "部分",
+                    "含义",
+                    "用法"
+                  ],
+                  "rows": [
+                    [
+                      "It",
+                      "它，指这个修复",
+                      "句子的主语。"
+                    ],
+                    [
+                      "also",
+                      "也",
+                      "这里放在主要动词 needs 前。"
+                    ],
+                    [
+                      "needs",
+                      "需要",
+                      "一般现在时中，it 是第三人称单数，所以加 s。"
+                    ],
+                    [
+                      "to be checked",
+                      "被检查",
+                      "need to 后接动词原形 be；be + checked 表示被检查。"
+                    ],
+                    [
+                      "by QA",
+                      "由 QA",
+                      "表示谁来检查。"
+                    ]
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "不是把 “also need to be” 整体背成固定搭配。主要结构是：**某物 + needs to be + 过去分词**，意思是“某物需要被……”。",
+                  "html": "不是把 “also need to be” 整体背成固定搭配。主要结构是：<strong>某物 + needs to be + 过去分词</strong>，意思是“某物需要被……”。"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "过去分词是动词的一种形式：规则动词通常加 ed；不规则动词需要单独记。这里 checked、fixed、updated 都是规则形式，send 的过去分词是 sent。",
+                  "html": "过去分词是动词的一种形式：规则动词通常加 ed；不规则动词需要单独记。这里 checked、fixed、updated 都是规则形式，send 的过去分词是 sent。"
+                },
+                {
+                  "type": "table",
+                  "columns": [
+                    "工作场景",
+                    "英文"
+                  ],
+                  "rows": [
+                    [
+                      "这个 bug 需要修复。",
+                      "This bug needs to be fixed."
+                    ],
+                    [
+                      "这个报表需要更新。",
+                      "This report needs to be updated."
+                    ],
+                    [
+                      "这些问题需要检查。",
+                      "These issues need to be checked."
+                    ],
+                    [
+                      "这封邮件需要发送。",
+                      "This email needs to be sent."
+                    ]
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "单数 bug 用 needs；复数 issues 用 need。",
+                  "html": "单数 bug 用 needs；复数 issues 用 need。"
+                }
+              ],
+              "text": "意思：这个修复也需要由 QA 检查。\n先比较两种说法\n英文 中文 谁做检查\nI need to check it. 我需要检查它。 我去检查。\nIt needs to be checked. 它需要被检查。 它接受检查。\n“它”不能自己检查自己，这里要表达“被检查”，所以使用被动结构。\n把句子拆开\n部分 含义 用法\nIt 它，指这个修复 句子的主语。\nalso 也 这里放在主要动词 needs 前。\nneeds 需要 一般现在时中，it 是第三人称单数，所以加 s。\nto be checked 被检查 need to 后接动词原形 be；be + checked 表示被检查。\nby QA 由 QA 表示谁来检查。\n不是把 “also need to be” 整体背成固定搭配。主要结构是：**某物 + needs to be + 过去分词**，意思是“某物需要被……”。\n过去分词是动词的一种形式：规则动词通常加 ed；不规则动词需要单独记。这里 checked、fixed、updated 都是规则形式，send 的过去分词是 sent。\n工作场景 英文\n这个 bug 需要修复。 This bug needs to be fixed.\n这个报表需要更新。 This report needs to be updated.\n这些问题需要检查。 These issues need to be checked.\n这封邮件需要发送。 This email needs to be sent.\n单数 bug 用 needs；复数 issues 用 need。"
+            },
+            {
+              "type": "other",
+              "heading": "第一段：UAT 词汇和句型",
+              "blocks": [
+                {
+                  "type": "subheading",
+                  "level": 3,
+                  "text": "1. Yesterday, I fixed a UAT issue related to the New Task List Report in the 5100 environment.",
+                  "html": "1. Yesterday, I fixed a UAT issue related to the New Task List Report in the 5100 environment."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "先抓最短主干：**I fixed a UAT issue.** 我修复了一个 UAT 问题。",
+                  "html": "先抓最短主干：<strong>I fixed a UAT issue.</strong> 我修复了一个 UAT 问题。"
+                },
+                {
+                  "type": "table",
+                  "columns": [
+                    "表达",
+                    "中文",
+                    "为什么这样说"
+                  ],
+                  "rows": [
+                    [
+                      "yesterday",
+                      "昨天，即 11 月 30 日",
+                      "yesterday 前不加 on 或 in；具体日期可说 on November 30。"
+                    ],
+                    [
+                      "fixed",
+                      "修复了",
+                      "昨天发生的动作，用 fix 的过去式。"
+                    ],
+                    [
+                      "issue",
+                      "问题",
+                      "含义比 bug 广，也可以指需要调查的情况。"
+                    ],
+                    [
+                      "related to",
+                      "与……有关",
+                      "可整体记：an issue related to the report。"
+                    ],
+                    [
+                      "environment",
+                      "运行环境",
+                      "5100 environment 就是 5100 环境。"
+                    ]
+                  ]
+                },
+                {
+                  "type": "subheading",
+                  "level": 3,
+                  "text": "2. However, the root cause is still not fully clear.",
+                  "html": "2. However, the root cause is still not fully clear."
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    "However：不过、然而，用来引出转折。",
+                    "root cause：根本原因；root 本义是“根”。",
+                    "still：仍然；fully：完全；clear：清楚的。",
+                    "still not fully clear：仍未完全明确。"
+                  ],
+                  "html_items": [
+                    "However：不过、然而，用来引出转折。",
+                    "root cause：根本原因；root 本义是“根”。",
+                    "still：仍然；fully：完全；clear：清楚的。",
+                    "still not fully clear：仍未完全明确。"
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "如果不明确的是验收标准，应说：**The acceptance criteria are still not fully clear.** 不要把“根因”和“需求”混为一谈。",
+                  "html": "如果不明确的是验收标准，应说：<strong>The acceptance criteria are still not fully clear.</strong> 不要把“根因”和“需求”混为一谈。"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "原来长句中的 although 表示“虽然”，后面接完整句子；英语通常不同时使用 although 和 but。口头汇报可以拆成两句，用 However 连接。",
+                  "html": "原来长句中的 although 表示“虽然”，后面接完整句子；英语通常不同时使用 although 和 but。口头汇报可以拆成两句，用 However 连接。"
+                },
+                {
+                  "type": "subheading",
+                  "level": 3,
+                  "text": "3. Lemon provided detailed AC in another Teams chat.",
+                  "html": "3. Lemon provided detailed AC in another Teams chat."
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    "provide / provided：提供 / 提供了。",
+                    "details 是名词“细节”；detailed 是形容词“详细的”。所以用 detailed AC。",
+                    "AC = acceptance criteria：验收标准，即达到什么要求才算通过。",
+                    "another Teams chat：另一个 Teams 聊天。"
+                  ],
+                  "html_items": [
+                    "provide / provided：提供 / 提供了。",
+                    "details 是名词“细节”；detailed 是形容词“详细的”。所以用 detailed AC。",
+                    "AC = acceptance criteria：验收标准，即达到什么要求才算通过。",
+                    "another Teams chat：另一个 Teams 聊天。"
+                  ]
+                },
+                {
+                  "type": "subheading",
+                  "level": 3,
+                  "text": "4. There may also be a new ticket for this issue.",
+                  "html": "4. There may also be a new ticket for this issue."
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    "There is a new ticket：有一个新 ticket。",
+                    "There may be a new ticket：可能有一个新 ticket。",
+                    "may 表示可能，后面用动词原形 be，不能说 may is。",
+                    "also 表示“也”，这里放在 may 和 be 之间。"
+                  ],
+                  "html_items": [
+                    "There is a new ticket：有一个新 ticket。",
+                    "There may be a new ticket：可能有一个新 ticket。",
+                    "may 表示可能，后面用动词原形 be，不能说 may is。",
+                    "also 表示“也”，这里放在 may 和 be 之间。"
+                  ]
+                },
+                {
+                  "type": "subheading",
+                  "level": 3,
+                  "text": "5. Yoki hasn’t had time to verify the fix yet.",
+                  "html": "5. Yoki hasn’t had time to verify the fix yet."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "中文：Yoki 到现在还没有时间验证这个修复。",
+                  "html": "中文：Yoki 到现在还没有时间验证这个修复。"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    "have time to do something：有时间做某事。",
+                    "hasn’t had time：到现在还没有时间。hasn’t 帮助构成现在完成时；had 是 have 的过去分词。",
+                    "time 在这里指可用的时间，不加 a。不是 hasn’t had a time。",
+                    "verify：验证、确认；the fix 中的 fix 是名词“修复”。",
+                    "yet：还、尚，常放在这类否定句末尾。"
+                  ],
+                  "html_items": [
+                    "have time to do something：有时间做某事。",
+                    "hasn’t had time：到现在还没有时间。hasn’t 帮助构成现在完成时；had 是 have 的过去分词。",
+                    "time 在这里指可用的时间，不加 a。不是 hasn’t had a time。",
+                    "verify：验证、确认；the fix 中的 fix 是名词“修复”。",
+                    "yet：还、尚，常放在这类否定句末尾。"
+                  ]
+                },
+                {
+                  "type": "subheading",
+                  "level": 3,
+                  "text": "6. I’m waiting for Yoki to check it.",
+                  "html": "6. I’m waiting for Yoki to check it."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**wait for someone to do something** = 等某人做某事。",
+                  "html": "<strong>wait for someone to do something</strong> = 等某人做某事。"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    "I’m waiting：我正在等。",
+                    "I’ll wait：我会等。",
+                    "不说 I will waiting。",
+                    "例：I’m waiting for Jacky to reply. 我正在等 Jacky 回复。"
+                  ],
+                  "html_items": [
+                    "I’m waiting：我正在等。",
+                    "I’ll wait：我会等。",
+                    "不说 I will waiting。",
+                    "例：I’m waiting for Jacky to reply. 我正在等 Jacky 回复。"
+                  ]
+                }
+              ],
+              "text": "1. Yesterday, I fixed a UAT issue related to the New Task List Report in the 5100 environment.\n先抓最短主干：**I fixed a UAT issue.** 我修复了一个 UAT 问题。\n表达 中文 为什么这样说\nyesterday 昨天，即 11 月 30 日 yesterday 前不加 on 或 in；具体日期可说 on November 30。\nfixed 修复了 昨天发生的动作，用 fix 的过去式。\nissue 问题 含义比 bug 广，也可以指需要调查的情况。\nrelated to 与……有关 可整体记：an issue related to the report。\nenvironment 运行环境 5100 environment 就是 5100 环境。\n2. However, the root cause is still not fully clear.\nHowever：不过、然而，用来引出转折。\nroot cause：根本原因；root 本义是“根”。\nstill：仍然；fully：完全；clear：清楚的。\nstill not fully clear：仍未完全明确。\n如果不明确的是验收标准，应说：**The acceptance criteria are still not fully clear.** 不要把“根因”和“需求”混为一谈。\n原来长句中的 although 表示“虽然”，后面接完整句子；英语通常不同时使用 although 和 but。口头汇报可以拆成两句，用 However 连接。\n3. Lemon provided detailed AC in another Teams chat.\nprovide / provided：提供 / 提供了。\ndetails 是名词“细节”；detailed 是形容词“详细的”。所以用 detailed AC。\nAC = acceptance criteria：验收标准，即达到什么要求才算通过。\nanother Teams chat：另一个 Teams 聊天。\n4. There may also be a new ticket for this issue.\nThere is a new ticket：有一个新 ticket。\nThere may be a new ticket：可能有一个新 ticket。\nmay 表示可能，后面用动词原形 be，不能说 may is。\nalso 表示“也”，这里放在 may 和 be 之间。\n5. Yoki hasn’t had time to verify the fix yet.\n中文：Yoki 到现在还没有时间验证这个修复。\nhave time to do something：有时间做某事。\nhasn’t had time：到现在还没有时间。hasn’t 帮助构成现在完成时；had 是 have 的过去分词。\ntime 在这里指可用的时间，不加 a。不是 hasn’t had a time。\nverify：验证、确认；the fix 中的 fix 是名词“修复”。\nyet：还、尚，常放在这类否定句末尾。\n6. I’m waiting for Yoki to check it.\n**wait for someone to do something** = 等某人做某事。\nI’m waiting：我正在等。\nI’ll wait：我会等。\n不说 I will waiting。\n例：I’m waiting for Jacky to reply. 我正在等 Jacky 回复。"
+            },
+            {
+              "type": "other",
+              "heading": "第二段：报表交接",
+              "blocks": [
+                {
+                  "type": "subheading",
+                  "level": 3,
+                  "text": "1. I also handed over the Individual Product Report to the DO team.",
+                  "html": "1. I also handed over the Individual Product Report to the DO team."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**hand over something to someone** = 把某项工作交接给某人。",
+                  "html": "<strong>hand over something to someone</strong> = 把某项工作交接给某人。"
+                },
+                {
+                  "type": "table",
+                  "columns": [
+                    "表达",
+                    "用途",
+                    "例句"
+                  ],
+                  "rows": [
+                    [
+                      "hand over",
+                      "动词：交接",
+                      "I handed over the report."
+                    ],
+                    [
+                      "handover",
+                      "名词：交接",
+                      "We had a handover meeting."
+                    ]
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "因为动作已发生，用 handed over。不能只说 I hand over 来汇报昨天已做完的动作。",
+                  "html": "因为动作已发生，用 handed over。不能只说 I hand over 来汇报昨天已做完的动作。"
+                },
+                {
+                  "type": "subheading",
+                  "level": 3,
+                  "text": "2. After the handover meeting, they sent me three questions.",
+                  "html": "2. After the handover meeting, they sent me three questions."
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    "after：在……之后。",
+                    "send someone something：给某人发送某物。",
+                    "sent 是 send 的过去式。",
+                    "me 是“我”，my 是“我的”。因此说 sent me three questions，不说 sent to my three questions。"
+                  ],
+                  "html_items": [
+                    "after：在……之后。",
+                    "send someone something：给某人发送某物。",
+                    "sent 是 send 的过去式。",
+                    "me 是“我”，my 是“我的”。因此说 sent me three questions，不说 sent to my three questions。"
+                  ]
+                },
+                {
+                  "type": "subheading",
+                  "level": 3,
+                  "text": "3. I checked the report code and discussed the questions with the PO to clarify the issues.",
+                  "html": "3. I checked the report code and discussed the questions with the PO to clarify the issues."
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    "checked：检查了。",
+                    "**discuss something with someone**：和某人讨论某事。",
+                    "discuss 后直接接内容，不加 about。",
+                    "clarify：澄清、弄明白。",
+                    "**to clarify the issues**：为了澄清这些问题。这里 to 表示目的。",
+                    "We clarified the issues. 比 We got a clarified result. 更自然。"
+                  ],
+                  "html_items": [
+                    "checked：检查了。",
+                    "<strong>discuss something with someone</strong>：和某人讨论某事。",
+                    "discuss 后直接接内容，不加 about。",
+                    "clarify：澄清、弄明白。",
+                    "<strong>to clarify the issues</strong>：为了澄清这些问题。这里 to 表示目的。",
+                    "We clarified the issues. 比 We got a clarified result. 更自然。"
+                  ]
+                },
+                {
+                  "type": "subheading",
+                  "level": 3,
+                  "text": "4. Then I replied by email.",
+                  "html": "4. Then I replied by email."
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    "then：然后。",
+                    "**reply by email**：通过邮件回复。",
+                    "reply 是回复，replay 是重新播放，两个词不同。",
+                    "reply 的过去式是 replied。"
+                  ],
+                  "html_items": [
+                    "then：然后。",
+                    "<strong>reply by email</strong>：通过邮件回复。",
+                    "reply 是回复，replay 是重新播放，两个词不同。",
+                    "reply 的过去式是 replied。"
+                  ]
+                }
+              ],
+              "text": "1. I also handed over the Individual Product Report to the DO team.\n**hand over something to someone** = 把某项工作交接给某人。\n表达 用途 例句\nhand over 动词：交接 I handed over the report.\nhandover 名词：交接 We had a handover meeting.\n因为动作已发生，用 handed over。不能只说 I hand over 来汇报昨天已做完的动作。\n2. After the handover meeting, they sent me three questions.\nafter：在……之后。\nsend someone something：给某人发送某物。\nsent 是 send 的过去式。\nme 是“我”，my 是“我的”。因此说 sent me three questions，不说 sent to my three questions。\n3. I checked the report code and discussed the questions with the PO to clarify the issues.\nchecked：检查了。\n**discuss something with someone**：和某人讨论某事。\ndiscuss 后直接接内容，不加 about。\nclarify：澄清、弄明白。\n**to clarify the issues**：为了澄清这些问题。这里 to 表示目的。\nWe clarified the issues. 比 We got a clarified result. 更自然。\n4. Then I replied by email.\nthen：然后。\n**reply by email**：通过邮件回复。\nreply 是回复，replay 是重新播放，两个词不同。\nreply 的过去式是 replied。"
+            },
+            {
+              "type": "other",
+              "heading": "第三段：CMDB",
+              "blocks": [
+                {
+                  "type": "subheading",
+                  "level": 3,
+                  "text": "1. Jacky asked me to update the information for IA and PTS in CMDB.",
+                  "html": "1. Jacky asked me to update the information for IA and PTS in CMDB."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**ask someone to do something** = 请／让某人做某事。",
+                  "html": "<strong>ask someone to do something</strong> = 请／让某人做某事。"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    "Jacky asked me：Jacky 让我。",
+                    "to update the information：更新信息。",
+                    "information 通常不可数，不加 an，也不加 s。"
+                  ],
+                  "html_items": [
+                    "Jacky asked me：Jacky 让我。",
+                    "to update the information：更新信息。",
+                    "information 通常不可数，不加 an，也不加 s。"
+                  ]
+                },
+                {
+                  "type": "subheading",
+                  "level": 3,
+                  "text": "2. The server team added a new field called “business tier” to show how important each system is to the business.",
+                  "html": "2. The server team added a new field called “business tier” to show how important each system is to the business."
+                },
+                {
+                  "type": "table",
+                  "columns": [
+                    "部分",
+                    "含义"
+                  ],
+                  "rows": [
+                    [
+                      "The server team added a new field",
+                      "服务器团队新增了一个字段。"
+                    ],
+                    [
+                      "called “business tier”",
+                      "这个字段叫 business tier。"
+                    ],
+                    [
+                      "to show",
+                      "用来表示。"
+                    ],
+                    [
+                      "how important each system is to the business",
+                      "每个系统对业务有多重要。"
+                    ]
+                  ]
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    "field：数据库、表单中的“字段”。",
+                    "tier：等级、层级。此处 business tier 指业务重要性等级，具体以公司定义为准。",
+                    "indicate：表示、表明；可用更容易的 show 替代。",
+                    "critical：在本场景指“至关重要的”；可先用 important 来表达。"
+                  ],
+                  "html_items": [
+                    "field：数据库、表单中的“字段”。",
+                    "tier：等级、层级。此处 business tier 指业务重要性等级，具体以公司定义为准。",
+                    "indicate：表示、表明；可用更容易的 show 替代。",
+                    "critical：在本场景指“至关重要的”；可先用 important 来表达。"
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "原句较难的版本是：**to indicate how critical each system is to the business**。",
+                  "html": "原句较难的版本是：<strong>to indicate how critical each system is to the business</strong>。"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "为什么 each system is 放在后面？",
+                  "html": "为什么 each system is 放在后面？"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    "单独提问：How important **is each system**? 每个系统有多重要？",
+                    "放进另一句话：show how important **each system is**，表示每个系统有多重要。"
+                  ],
+                  "html_items": [
+                    "单独提问：How important <strong>is each system</strong>? 每个系统有多重要？",
+                    "放进另一句话：show how important <strong>each system is</strong>，表示每个系统有多重要。"
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "后者不再单独提问，所以用正常的“主语 + 动词”顺序。",
+                  "html": "后者不再单独提问，所以用正常的“主语 + 动词”顺序。"
+                },
+                {
+                  "type": "subheading",
+                  "level": 3,
+                  "text": "3. When there’s an issue in production, this helps them decide which systems to fix first.",
+                  "html": "3. When there’s an issue in production, this helps them decide which systems to fix first."
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    "**When there’s an issue in production**：当生产环境出现问题时。",
+                    "一个问题：there is an issue；多个问题：there are issues。",
+                    "**help someone do something**：帮助某人做某事。",
+                    "this 是单数，所以用 helps；后面 decide 用原形。",
+                    "**which systems to fix first**：先修复哪些系统。",
+                    "first 在这里表示优先、首先。"
+                  ],
+                  "html_items": [
+                    "<strong>When there’s an issue in production</strong>：当生产环境出现问题时。",
+                    "一个问题：there is an issue；多个问题：there are issues。",
+                    "<strong>help someone do something</strong>：帮助某人做某事。",
+                    "this 是单数，所以用 helps；后面 decide 用原形。",
+                    "<strong>which systems to fix first</strong>：先修复哪些系统。",
+                    "first 在这里表示优先、首先。"
+                  ]
+                },
+                {
+                  "type": "subheading",
+                  "level": 3,
+                  "text": "4. I filled in the relevant information for IA and PTS.",
+                  "html": "4. I filled in the relevant information for IA and PTS."
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    "**fill in**：填写。过去式是 filled in。",
+                    "filter：过滤，与 fill in 不同。",
+                    "relevant information：与当前事情相关的信息。"
+                  ],
+                  "html_items": [
+                    "<strong>fill in</strong>：填写。过去式是 filled in。",
+                    "filter：过滤，与 fill in 不同。",
+                    "relevant information：与当前事情相关的信息。"
+                  ]
+                }
+              ],
+              "text": "1. Jacky asked me to update the information for IA and PTS in CMDB.\n**ask someone to do something** = 请／让某人做某事。\nJacky asked me：Jacky 让我。\nto update the information：更新信息。\ninformation 通常不可数，不加 an，也不加 s。\n2. The server team added a new field called “business tier” to show how important each system is to the business.\n部分 含义\nThe server team added a new field 服务器团队新增了一个字段。\ncalled “business tier” 这个字段叫 business tier。\nto show 用来表示。\nhow important each system is to the business 每个系统对业务有多重要。\nfield：数据库、表单中的“字段”。\ntier：等级、层级。此处 business tier 指业务重要性等级，具体以公司定义为准。\nindicate：表示、表明；可用更容易的 show 替代。\ncritical：在本场景指“至关重要的”；可先用 important 来表达。\n原句较难的版本是：**to indicate how critical each system is to the business**。\n为什么 each system is 放在后面？\n单独提问：How important **is each system**? 每个系统有多重要？\n放进另一句话：show how important **each system is**，表示每个系统有多重要。\n后者不再单独提问，所以用正常的“主语 + 动词”顺序。\n3. When there’s an issue in production, this helps them decide which systems to fix first.\n**When there’s an issue in production**：当生产环境出现问题时。\n一个问题：there is an issue；多个问题：there are issues。\n**help someone do something**：帮助某人做某事。\nthis 是单数，所以用 helps；后面 decide 用原形。\n**which systems to fix first**：先修复哪些系统。\nfirst 在这里表示优先、首先。\n4. I filled in the relevant information for IA and PTS.\n**fill in**：填写。过去式是 filled in。\nfilter：过滤，与 fill in 不同。\nrelevant information：与当前事情相关的信息。"
+            },
+            {
+              "type": "corrections",
+              "heading": "本次重点纠正",
+              "blocks": [
+                {
+                  "type": "table",
+                  "columns": [
+                    "原表达／易错点",
+                    "推荐表达"
+                  ],
+                  "rows": [
+                    [
+                      "On Friday（本次实际是周一的工作）",
+                      "Yesterday / On November 30"
+                    ],
+                    [
+                      "I fix…（汇报已完成的工作）",
+                      "I fixed…"
+                    ],
+                    [
+                      "I will waiting",
+                      "I’m waiting / I will wait"
+                    ],
+                    [
+                      "wait Yoki verify",
+                      "wait for Yoki to verify"
+                    ],
+                    [
+                      "it also need to be checked",
+                      "it also needs to be checked"
+                    ],
+                    [
+                      "hasn’t had a time",
+                      "hasn’t had time"
+                    ],
+                    [
+                      "I hand over…（汇报过去）",
+                      "I handed over…"
+                    ],
+                    [
+                      "discuss about the questions",
+                      "discuss the questions"
+                    ],
+                    [
+                      "replay email",
+                      "reply by email"
+                    ],
+                    [
+                      "filter information（想表达填写）",
+                      "fill in the information"
+                    ]
+                  ]
+                }
+              ],
+              "text": "原表达／易错点 推荐表达\nOn Friday（本次实际是周一的工作） Yesterday / On November 30\nI fix…（汇报已完成的工作） I fixed…\nI will waiting I’m waiting / I will wait\nwait Yoki verify wait for Yoki to verify\nit also need to be checked it also needs to be checked\nhasn’t had a time hasn’t had time\nI hand over…（汇报过去） I handed over…\ndiscuss about the questions discuss the questions\nreplay email reply by email\nfilter information（想表达填写） fill in the information"
+            },
+            {
+              "type": "other",
+              "heading": "优先记住五个结构",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "1. needs to be checked：需要被检查。\n2. wait for someone to do something：等某人做某事。\n3. discuss something with someone：与某人讨论某事。\n4. ask someone to do something：请／让某人做某事。\n5. help someone do something：帮助某人做某事。",
+                  "html": "1. needs to be checked：需要被检查。<br>2. wait for someone to do something：等某人做某事。<br>3. discuss something with someone：与某人讨论某事。<br>4. ask someone to do something：请／让某人做某事。<br>5. help someone do something：帮助某人做某事。"
+                }
+              ],
+              "text": "1. needs to be checked：需要被检查。\n2. wait for someone to do something：等某人做某事。\n3. discuss something with someone：与某人讨论某事。\n4. ask someone to do something：请／让某人做某事。\n5. help someone do something：帮助某人做某事。"
+            },
+            {
+              "type": "review",
+              "heading": "下次复习",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "先不看英文，用自己的话说出三件事：UAT 修复与验证、报表交接后的答疑、CMDB 的 business tier。先表达准确，再练流畅度，不要求逐字背诵。",
+                  "html": "先不看英文，用自己的话说出三件事：UAT 修复与验证、报表交接后的答疑、CMDB 的 business tier。先表达准确，再练流畅度，不要求逐字背诵。"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "练习流程：中文概述 → 英文转述 → 英文追问 → 英文回答 → 统一纠正。过程中不逐句打断；背景中其他人的讲话不作为用户的练习内容。",
+                  "html": "练习流程：中文概述 → 英文转述 → 英文追问 → 英文回答 → 统一纠正。过程中不逐句打断；背景中其他人的讲话不作为用户的练习内容。"
+                }
+              ],
+              "text": "先不看英文，用自己的话说出三件事：UAT 修复与验证、报表交接后的答疑、CMDB 的 business tier。先表达准确，再练流畅度，不要求逐字背诵。\n练习流程：中文概述 → 英文转述 → 英文追问 → 英文回答 → 统一纠正。过程中不逐句打断；背景中其他人的讲话不作为用户的练习内容。"
+            }
+          ]
+        }
+      ],
+      "search_text": "2026-12-01\n站会英语练习\n站会英语练习\n说明\n练习日期：2026-12-01。工作发生日期：2026-11-30（周一）。\n本次站会汇报的是昨天（11 月 30 日）的工作。\n名称约定\nLemon、Jacky、Yoki（人名）；DO team（团队，暂不展开未确认的全称）；5100 environment（环境）。\n中文原意\n11 月 30 日，我修复了 5100 环境中与 New Task List Report 相关的一个 UAT 问题。根因仍未完全明确。Lemon 在另一个 Teams 聊天中提供了详细的验收标准，这个问题可能还有一个新 ticket。Yoki 还没时间验证，所以我正在等待 Yoki 检查。这个修复也需要经过 QA 检查。\n我还把 Individual Product Report 交接给了 DO 团队。交接会议后，他们发来了三个问题。我检查了报表代码，与 PO 讨论、澄清了这些问题，然后通过邮件回复。\nJacky 让我更新 CMDB 中 IA 和 PTS 的信息。服务器团队新增了 business tier 字段，表示各系统对业务的重要程度。生产环境出现问题时，这能帮助他们决定优先处理哪些系统。我填写了 IA 和 PTS 的相关信息。\n待确认：前面的口述“根因仍不明确”是否实际指需求或 AC 不明确；新 ticket 是否已创建也未确认。这里保留不确定性，不将推测写成事实。\n最终英文汇报\nYesterday, I fixed a UAT issue related to the New Task List Report in the 5100 environment. However, the root cause is still not fully clear. Lemon provided detailed AC in another Teams chat, and there may also be a new ticket for this issue. Yoki hasn’t had time to verify the fix yet, so I’m waiting for Yoki to check it. The fix also needs to be checked by QA.\nI also handed over the Individual Product Report to the DO team. After the handover meeting, they sent me three questions. I checked the report code and discussed the questions with the PO to clarify the issues. Then I replied by email.\nJacky asked me to update the information for IA and PTS in CMDB. The server team added a new field called “business tier” to show how important each system is to the business. When there’s an issue in production, this helps them decide which systems to fix first. I filled in the relevant information for IA and PTS.\n英文追问与回答\n### 1. UAT 修复的下一步\n\n\n**Q:** What’s the next step for the UAT fix in the 5100 environment?\n\n中文：5100 环境中的 UAT 修复，下一步是什么？\n\n**A:** I’m waiting for Yoki to verify the fix. Since this is a UAT issue, it also needs to be checked by QA.\n\n中文：我正在等 Yoki 验证修复。因为这是 UAT 问题，也需要经过 QA 检查。\n\n### 2. 报表交接后的问题\n\n\n**Q:** What did the DO team send you after the handover meeting, and how did you handle it?\n\n中文：交接会议后，DO 团队发给你什么，你是怎么处理的？\n\n**A:** They sent me three questions. I checked the report code, discussed the questions with the PO, and replied by email.\n\n中文：他们发来了三个问题。我检查了报表代码，与 PO 讨论了这些问题，然后通过邮件回复。\n\n### 3. CMDB 任务\n\n\n**Q:** What task did Jacky give you about CMDB?\n\n中文：Jacky 给你安排了什么 CMDB 任务？\n\n**A:** Jacky asked me to fill in the information for IA and PTS in CMDB. The new business tier field helps the server team decide which systems to fix first when there’s an issue in production.\n\n中文：Jacky 让我填写 CMDB 中 IA 和 PTS 的信息。生产环境出现问题时，新的 business tier 字段可以帮助服务器团队决定先处理哪些系统。\n1. UAT 修复的下一步\nWhat’s the next step for the UAT fix in the 5100 environment?\n5100 环境中的 UAT 修复，下一步是什么？\nI’m waiting for Yoki to verify the fix. Since this is a UAT issue, it also needs to be checked by QA.\n我正在等 Yoki 验证修复。因为这是 UAT 问题，也需要经过 QA 检查。\n2. 报表交接后的问题\nWhat did the DO team send you after the handover meeting, and how did you handle it?\n交接会议后，DO 团队发给你什么，你是怎么处理的？\nThey sent me three questions. I checked the report code, discussed the questions with the PO, and replied by email.\n他们发来了三个问题。我检查了报表代码，与 PO 讨论了这些问题，然后通过邮件回复。\n3. CMDB 任务\nWhat task did Jacky give you about CMDB?\nJacky 给你安排了什么 CMDB 任务？\nJacky asked me to fill in the information for IA and PTS in CMDB. The new business tier field helps the server team decide which systems to fix first when there’s an issue in production.\nJacky 让我填写 CMDB 中 IA 和 PTS 的信息。生产环境出现问题时，新的 business tier 字段可以帮助服务器团队决定先处理哪些系统。\n重点讲解：It also needs to be checked by QA.\n意思：这个修复也需要由 QA 检查。\n先比较两种说法\n英文 中文 谁做检查\nI need to check it. 我需要检查它。 我去检查。\nIt needs to be checked. 它需要被检查。 它接受检查。\n“它”不能自己检查自己，这里要表达“被检查”，所以使用被动结构。\n把句子拆开\n部分 含义 用法\nIt 它，指这个修复 句子的主语。\nalso 也 这里放在主要动词 needs 前。\nneeds 需要 一般现在时中，it 是第三人称单数，所以加 s。\nto be checked 被检查 need to 后接动词原形 be；be + checked 表示被检查。\nby QA 由 QA 表示谁来检查。\n不是把 “also need to be” 整体背成固定搭配。主要结构是：**某物 + needs to be + 过去分词**，意思是“某物需要被……”。\n过去分词是动词的一种形式：规则动词通常加 ed；不规则动词需要单独记。这里 checked、fixed、updated 都是规则形式，send 的过去分词是 sent。\n工作场景 英文\n这个 bug 需要修复。 This bug needs to be fixed.\n这个报表需要更新。 This report needs to be updated.\n这些问题需要检查。 These issues need to be checked.\n这封邮件需要发送。 This email needs to be sent.\n单数 bug 用 needs；复数 issues 用 need。\n第一段：UAT 词汇和句型\n1. Yesterday, I fixed a UAT issue related to the New Task List Report in the 5100 environment.\n先抓最短主干：**I fixed a UAT issue.** 我修复了一个 UAT 问题。\n表达 中文 为什么这样说\nyesterday 昨天，即 11 月 30 日 yesterday 前不加 on 或 in；具体日期可说 on November 30。\nfixed 修复了 昨天发生的动作，用 fix 的过去式。\nissue 问题 含义比 bug 广，也可以指需要调查的情况。\nrelated to 与……有关 可整体记：an issue related to the report。\nenvironment 运行环境 5100 environment 就是 5100 环境。\n2. However, the root cause is still not fully clear.\nHowever：不过、然而，用来引出转折。\nroot cause：根本原因；root 本义是“根”。\nstill：仍然；fully：完全；clear：清楚的。\nstill not fully clear：仍未完全明确。\n如果不明确的是验收标准，应说：**The acceptance criteria are still not fully clear.** 不要把“根因”和“需求”混为一谈。\n原来长句中的 although 表示“虽然”，后面接完整句子；英语通常不同时使用 although 和 but。口头汇报可以拆成两句，用 However 连接。\n3. Lemon provided detailed AC in another Teams chat.\nprovide / provided：提供 / 提供了。\ndetails 是名词“细节”；detailed 是形容词“详细的”。所以用 detailed AC。\nAC = acceptance criteria：验收标准，即达到什么要求才算通过。\nanother Teams chat：另一个 Teams 聊天。\n4. There may also be a new ticket for this issue.\nThere is a new ticket：有一个新 ticket。\nThere may be a new ticket：可能有一个新 ticket。\nmay 表示可能，后面用动词原形 be，不能说 may is。\nalso 表示“也”，这里放在 may 和 be 之间。\n5. Yoki hasn’t had time to verify the fix yet.\n中文：Yoki 到现在还没有时间验证这个修复。\nhave time to do something：有时间做某事。\nhasn’t had time：到现在还没有时间。hasn’t 帮助构成现在完成时；had 是 have 的过去分词。\ntime 在这里指可用的时间，不加 a。不是 hasn’t had a time。\nverify：验证、确认；the fix 中的 fix 是名词“修复”。\nyet：还、尚，常放在这类否定句末尾。\n6. I’m waiting for Yoki to check it.\n**wait for someone to do something** = 等某人做某事。\nI’m waiting：我正在等。\nI’ll wait：我会等。\n不说 I will waiting。\n例：I’m waiting for Jacky to reply. 我正在等 Jacky 回复。\n第二段：报表交接\n1. I also handed over the Individual Product Report to the DO team.\n**hand over something to someone** = 把某项工作交接给某人。\n表达 用途 例句\nhand over 动词：交接 I handed over the report.\nhandover 名词：交接 We had a handover meeting.\n因为动作已发生，用 handed over。不能只说 I hand over 来汇报昨天已做完的动作。\n2. After the handover meeting, they sent me three questions.\nafter：在……之后。\nsend someone something：给某人发送某物。\nsent 是 send 的过去式。\nme 是“我”，my 是“我的”。因此说 sent me three questions，不说 sent to my three questions。\n3. I checked the report code and discussed the questions with the PO to clarify the issues.\nchecked：检查了。\n**discuss something with someone**：和某人讨论某事。\ndiscuss 后直接接内容，不加 about。\nclarify：澄清、弄明白。\n**to clarify the issues**：为了澄清这些问题。这里 to 表示目的。\nWe clarified the issues. 比 We got a clarified result. 更自然。\n4. Then I replied by email.\nthen：然后。\n**reply by email**：通过邮件回复。\nreply 是回复，replay 是重新播放，两个词不同。\nreply 的过去式是 replied。\n第三段：CMDB\n1. Jacky asked me to update the information for IA and PTS in CMDB.\n**ask someone to do something** = 请／让某人做某事。\nJacky asked me：Jacky 让我。\nto update the information：更新信息。\ninformation 通常不可数，不加 an，也不加 s。\n2. The server team added a new field called “business tier” to show how important each system is to the business.\n部分 含义\nThe server team added a new field 服务器团队新增了一个字段。\ncalled “business tier” 这个字段叫 business tier。\nto show 用来表示。\nhow important each system is to the business 每个系统对业务有多重要。\nfield：数据库、表单中的“字段”。\ntier：等级、层级。此处 business tier 指业务重要性等级，具体以公司定义为准。\nindicate：表示、表明；可用更容易的 show 替代。\ncritical：在本场景指“至关重要的”；可先用 important 来表达。\n原句较难的版本是：**to indicate how critical each system is to the business**。\n为什么 each system is 放在后面？\n单独提问：How important **is each system**? 每个系统有多重要？\n放进另一句话：show how important **each system is**，表示每个系统有多重要。\n后者不再单独提问，所以用正常的“主语 + 动词”顺序。\n3. When there’s an issue in production, this helps them decide which systems to fix first.\n**When there’s an issue in production**：当生产环境出现问题时。\n一个问题：there is an issue；多个问题：there are issues。\n**help someone do something**：帮助某人做某事。\nthis 是单数，所以用 helps；后面 decide 用原形。\n**which systems to fix first**：先修复哪些系统。\nfirst 在这里表示优先、首先。\n4. I filled in the relevant information for IA and PTS.\n**fill in**：填写。过去式是 filled in。\nfilter：过滤，与 fill in 不同。\nrelevant information：与当前事情相关的信息。\n本次重点纠正\n原表达／易错点 推荐表达\nOn Friday（本次实际是周一的工作） Yesterday / On November 30\nI fix…（汇报已完成的工作） I fixed…\nI will waiting I’m waiting / I will wait\nwait Yoki verify wait for Yoki to verify\nit also need to be checked it also needs to be checked\nhasn’t had a time hasn’t had time\nI hand over…（汇报过去） I handed over…\ndiscuss about the questions discuss the questions\nreplay email reply by email\nfilter information（想表达填写） fill in the information\n优先记住五个结构\n1. needs to be checked：需要被检查。\n2. wait for someone to do something：等某人做某事。\n3. discuss something with someone：与某人讨论某事。\n4. ask someone to do something：请／让某人做某事。\n5. help someone do something：帮助某人做某事。\n下次复习\n先不看英文，用自己的话说出三件事：UAT 修复与验证、报表交接后的答疑、CMDB 的 business tier。先表达准确，再练流畅度，不要求逐字背诵。\n练习流程：中文概述 → 英文转述 → 英文追问 → 英文回答 → 统一纠正。过程中不逐句打断；背景中其他人的讲话不作为用户的练习内容。"
+    },
     {
       "id": "2026-11-25",
       "date": "2026-11-25",

@@ -449,3 +449,20 @@ code {
   .day-head h2 { font-size: 24px; }
   table.sheet { display: block; overflow-x: auto; }
 }
+
+.prose h4.subhead {
+  margin: 1.1em 0 0.5em;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--navy, #1f2a44);
+}
+.prose h4.subhead:first-child { margin-top: 0; }
+.prose + .sheet, .prose + div > .sheet, .sheet + .prose { margin-top: 12px; }
+.qa .qa-label {
+  padding: 8px 18px;
+  font-size: 13px;
+  font-weight: 650;
+  color: var(--accent);
+  background: var(--paper, #fff);
+  border-bottom: 1px solid var(--line);
+}
